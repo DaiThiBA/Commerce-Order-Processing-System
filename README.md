@@ -1,4 +1,3 @@
-````md
 # Hệ Thống E-Commerce Microservices
 
 Nền tảng thương mại điện tử tập trung vào backend, được xây dựng theo kiến trúc **Spring Boot Microservices**.  
