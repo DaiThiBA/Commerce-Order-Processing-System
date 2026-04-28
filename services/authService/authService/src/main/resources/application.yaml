@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: auth-service
+
+keycloak:
+  auth-server-url: http://localhost:8080
+  realm: dtn2508
+  resource: backend
+  credentials:
+    secret: 'uqWJMnzZy1oCRVSocH1ePoT1c0MHizZj'
+
+server:
+  port: 8189
+
+eureka:
+  instance:
+    hostname: 127.0.0.1
+    ip-address: 127.0.0.1
+    prefer-ip-address: true
+  client:
+    service-url:
+      defaultZone: http://localhost:8762/eureka/

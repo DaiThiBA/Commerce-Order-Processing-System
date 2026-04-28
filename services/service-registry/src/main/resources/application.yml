@@ -1,0 +1,7 @@
+server:
+  port: 8762
+
+eureka:
+  client:
+    register-with-eureka: false  # Không ??ng kı chính nó
+    fetch-registry: false        # Không l?y danh sách registry
